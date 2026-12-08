@@ -11813,5 +11813,20 @@
         "status": "processed",
         "processed_at": "2026-12-05T21:07:27.338932",
         "alert_triggered": true
+    },
+    "house_20037960_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-08T23:54:15.399977",
+        "alert_triggered": false
+    },
+    "house_20037961_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-08T23:54:15.771280",
+        "alert_triggered": true
+    },
+    "house_20035057_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-08T23:54:16.010618",
+        "alert_triggered": false
     }
 }
