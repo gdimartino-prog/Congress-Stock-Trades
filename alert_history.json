@@ -11848,5 +11848,130 @@
         "status": "processed",
         "processed_at": "2026-12-10T03:54:24.148313",
         "alert_triggered": false
+    },
+    "house_20037940_g11": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:29.876807",
+        "alert_triggered": true
+    },
+    "house_20037940_g8": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:30.197379",
+        "alert_triggered": false
+    },
+    "house_20037940_g4": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:30.577315",
+        "alert_triggered": false
+    },
+    "house_20037940_g3": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:30.915941",
+        "alert_triggered": false
+    },
+    "house_20037975_g0": {
+        "status": "failed",
+        "processed_at": "2026-12-11T06:22:31.931831",
+        "reason": "price_fetch_failed"
+    },
+    "house_20037974_g3": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:32.478928",
+        "alert_triggered": true
+    },
+    "house_20037974_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:32.782068",
+        "alert_triggered": false
+    },
+    "house_20037974_g4": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:32.932609",
+        "alert_triggered": false
+    },
+    "house_20037974_g2": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:33.303677",
+        "alert_triggered": true
+    },
+    "house_20037974_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:33.631315",
+        "alert_triggered": true
+    },
+    "house_20037940_g6": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:33.960429",
+        "alert_triggered": true
+    },
+    "house_20037940_g10": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:34.114954",
+        "alert_triggered": true
+    },
+    "house_20037940_g13": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:34.522611",
+        "alert_triggered": true
+    },
+    "house_20037940_g12": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:34.933539",
+        "alert_triggered": true
+    },
+    "house_20037940_g9": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:35.094178",
+        "alert_triggered": true
+    },
+    "house_20037940_g7": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:35.238802",
+        "alert_triggered": false
+    },
+    "house_20037940_g5": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:35.580816",
+        "alert_triggered": true
+    },
+    "house_20037940_g2": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:35.973281",
+        "alert_triggered": true
+    },
+    "house_20037940_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:36.190317",
+        "alert_triggered": true
+    },
+    "house_20037940_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:36.634774",
+        "alert_triggered": true
+    },
+    "house_9116425_g9": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:36.940170",
+        "alert_triggered": false
+    },
+    "house_9116425_g8": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:37.083806",
+        "alert_triggered": false
+    },
+    "house_9116425_g5": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:37.390951",
+        "alert_triggered": false
+    },
+    "house_9116425_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:37.735808",
+        "alert_triggered": true
+    },
+    "house_9116425_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-11T06:22:38.142836",
+        "alert_triggered": true
     }
 }
