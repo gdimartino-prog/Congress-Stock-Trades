@@ -11973,5 +11973,20 @@
         "status": "processed",
         "processed_at": "2026-12-11T06:22:38.142836",
         "alert_triggered": true
+    },
+    "senate_66d86a8b-53af-49e8-b99d-95da7b3bdbe6_t2": {
+        "status": "processed",
+        "processed_at": "2026-12-12T06:20:11.651619",
+        "alert_triggered": false
+    },
+    "senate_66d86a8b-53af-49e8-b99d-95da7b3bdbe6_t1": {
+        "status": "processed",
+        "processed_at": "2026-12-12T06:20:11.833275",
+        "alert_triggered": false
+    },
+    "senate_66d86a8b-53af-49e8-b99d-95da7b3bdbe6_t0": {
+        "status": "processed",
+        "processed_at": "2026-12-12T06:20:12.087978",
+        "alert_triggered": false
     }
 }
