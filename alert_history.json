@@ -12163,5 +12163,45 @@
         "status": "processed",
         "processed_at": "2026-12-14T04:06:11.839225",
         "alert_triggered": false
+    },
+    "house_20037936_g7": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:52.258392",
+        "alert_triggered": true
+    },
+    "house_20037936_g2": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:52.501016",
+        "alert_triggered": true
+    },
+    "house_20037936_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:52.807998",
+        "alert_triggered": false
+    },
+    "house_20037936_g6": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:53.058978",
+        "alert_triggered": false
+    },
+    "house_20037936_g5": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:53.167294",
+        "alert_triggered": false
+    },
+    "house_20037936_g3": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:53.412317",
+        "alert_triggered": true
+    },
+    "house_20037936_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:53.665745",
+        "alert_triggered": true
+    },
+    "house_20037936_g4": {
+        "status": "processed",
+        "processed_at": "2026-12-16T06:18:53.931321",
+        "alert_triggered": false
     }
 }
