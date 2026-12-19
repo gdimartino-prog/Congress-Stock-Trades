@@ -1,5 +1,23 @@
 [
     {
+        "id": "house_20038047_g3",
+        "ticker": "MTZ",
+        "filer_name": "Thomas H. Kean Jr",
+        "party": "R",
+        "state": "NJ",
+        "chamber": "house",
+        "transaction_type": "Purchase",
+        "transaction_date": "2026-11-03",
+        "amount_range_label": "$1,001 - $15,000",
+        "hist_price": 198.10000610351562,
+        "current_price": 185.42999267578125,
+        "diff_pct": -6.3957662985198285,
+        "alert_type": "BUY_OPPORTUNITY",
+        "doc_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+        "timestamp": "2026-12-19T17:26:58.967181",
+        "email_sent": false
+    },
+    {
         "id": "house_20021826_g2",
         "ticker": "LHX",
         "filer_name": "Grace Meng",
@@ -1779,24 +1797,6 @@
         "alert_type": "SELL_HIT",
         "doc_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
         "timestamp": "2026-12-05T21:07:23.773472",
-        "email_sent": false
-    },
-    {
-        "id": "oge_Walter-J-Clayton-11_01_2026-278T_pdf_g77",
-        "ticker": "NDAQ",
-        "filer_name": "Walter J Clayton",
-        "party": null,
-        "state": null,
-        "chamber": null,
-        "transaction_type": "Sale (Full)",
-        "transaction_date": "2026-10-21",
-        "amount_range_label": "$1,001 - $15,000",
-        "hist_price": 95.85295104980469,
-        "current_price": 111.23999786376953,
-        "diff_pct": 16.05276274276607,
-        "alert_type": "SELL_HIT",
-        "doc_url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/3139CCE635BE60F585258EC200331994/$FILE/Walter-J-Clayton-11.01.2026-278T.pdf",
-        "timestamp": "2026-12-05T21:07:23.623331",
         "email_sent": false
     }
 ]

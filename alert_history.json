@@ -12688,5 +12688,40 @@
         "status": "failed",
         "processed_at": "2026-12-18T17:58:10.467370",
         "reason": "price_fetch_failed"
+    },
+    "house_20038047_g5": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.144806",
+        "alert_triggered": false
+    },
+    "house_20038047_g0": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.272287",
+        "alert_triggered": false
+    },
+    "house_20038047_g1": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.408250",
+        "alert_triggered": false
+    },
+    "house_20038047_g6": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.530511",
+        "alert_triggered": false
+    },
+    "house_20038047_g2": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.700904",
+        "alert_triggered": false
+    },
+    "house_20038047_g4": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.843746",
+        "alert_triggered": false
+    },
+    "house_20038047_g3": {
+        "status": "processed",
+        "processed_at": "2026-12-19T17:26:58.967204",
+        "alert_triggered": true
     }
 }
